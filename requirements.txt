@@ -1,0 +1,6 @@
+baidu-aip==4.16.13
+# baidu-aip 4.16.13 imports chardet but does not declare it.
+chardet>=3.0.2,<8
+Pillow>=10
+python-dotenv>=1.0,<2
+requests>=2.31
